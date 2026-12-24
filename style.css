@@ -136,6 +136,7 @@ rgba(85,25,40,.75)
 );
 color:#B36A7B;
 font-size:12px;
+font-family:"Cormorant Garamond",serif;
 border-radius:999px;
 cursor:pointer;
 transition:0.3s ease;
@@ -217,4 +218,22 @@ pointer-events:none;
 
 .velvet-abyss-preview-wrapper{
 padding-top:40px;
+}
+
+.velvet-abyss-textbox i,
+.velvet-abyss-textbox em{
+background:linear-gradient(
+90deg,
+#E6A0AE,
+#C87589,
+#96425A,
+#E6A0AE
+);
+-webkit-background-clip:text;
+background-clip:text;
+-webkit-text-fill-color:transparent;
+color:transparent;
+text-shadow:
+0 0 4px rgba(200,117,137,.35),
+0 0 9px rgba(150,66,90,.2);
 }
