@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Crafty+Girls&family=Fleur+De+Leah&family=Imperial+Script&family=Overlock+SC&family=Passions+Conflict&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Crafty+Girls&family=Cormorant+Garamond&family=Fleur+De+Leah&family=Imperial+Script&family=Overlock+SC&family=Passions+Conflict&display=swap');
 
 #velvet-abyss{
 width:550px;
@@ -110,8 +110,8 @@ margin-bottom:0px;
 
 .velvet-abyss-textbox{
 font-family:"Cormorant Garamond", serif;
-font-size:13px;
-color:#8C3E52;
+font-size:15px;
+color:#BF5470;
 text-shadow:1px 1px 3px #000000;
 text-align:justify;
 }
