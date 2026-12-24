@@ -234,6 +234,7 @@ background-clip:text;
 -webkit-text-fill-color:transparent;
 color:transparent;
 text-shadow:
-0 0 4px rgba(200,117,137,.35),
-0 0 9px rgba(150,66,90,.2);
+0 0 4px rgba(230,108,153,.55),
+0 0 9px rgba(230,160,194,.4),
+0 0 14px rgba(189,47,103,.2);
 }
