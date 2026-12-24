@@ -1,7 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Crafty+Girls&family=Cormorant+Garamond&family=Fleur+De+Leah&family=Imperial+Script&family=Overlock+SC&family=Passions+Conflict&display=swap');
 
 #velvet-abyss{
-width:550px;
+width:500px;
 display:flex;
 flex-direction:column;
 position:relative;
@@ -32,7 +32,7 @@ background-image:url("https://i.pinimg.com/736x/75/01/78/7501786655bb22e5cad5ef3
 }
 
 .velvet-abyss-top-side{
-width:550px;
+width:500px;
 height:90px;
 flex:0 0 90px;
 display:block;
@@ -44,7 +44,7 @@ clip-path:path("M 0 90 L 0 48 L 135 48 C 185 48 205 18 275 18 C 345 18 365 48 41
 }
 
 .velvet-abyss-bottom-side{
-width:550px;
+width:500px;
 height:40px;
 flex:0 0 40px;
 display:block;
